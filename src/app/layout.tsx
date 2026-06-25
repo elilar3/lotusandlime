@@ -94,6 +94,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script src="https://script.menju.se/MenjuMenuScript.js?id=ciGoLF2pPbe9kDZwUelv" async></script>
+      </head>
       <body
         className={`${inter.variable} ${playfair.variable} antialiased`}
       >
